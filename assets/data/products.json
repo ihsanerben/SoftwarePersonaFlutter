@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Aurora Kulaklik",
+    "category": "Elektronik",
+    "description": "Gundelik kullanim icin hafif, kablosuz ve uzun pil omurlu kulaklik.",
+    "price": 49.99,
+    "image": "assets/images/headphones.png"
+  },
+  {
+    "id": 2,
+    "name": "Motion Saat",
+    "category": "Elektronik",
+    "description": "Adim, nabiz ve uyku takibi yapabilen suya dayanikli akilli saat.",
+    "price": 89.50,
+    "image": "assets/images/watch.png"
+  },
+  {
+    "id": 3,
+    "name": "Nimbus Canta",
+    "category": "Aksesuar",
+    "description": "Gunluk seyahat ve okul kullanimina uygun, cok bolmeli sirttan canta.",
+    "price": 39.00,
+    "image": "assets/images/backpack.png"
+  },
+  {
+    "id": 4,
+    "name": "Breeze Matara",
+    "category": "Yasam",
+    "description": "Paslanmaz celikten uretilmis, sicak-soguk koruma saglayan matara.",
+    "price": 24.75,
+    "image": "assets/images/bottle.png"
+  },
+  {
+    "id": 5,
+    "name": "Pixel Defter",
+    "category": "Ofis",
+    "description": "Nokta izgili tasarimiyla not alma ve planlama icin cok amacli defter.",
+    "price": 12.90,
+    "image": "assets/images/notebook.png"
+  },
+  {
+    "id": 6,
+    "name": "Wave Mouse",
+    "category": "Elektronik",
+    "description": "Ergonomik tasarimli, sessiz tiklama ozellikli kablosuz mouse.",
+    "price": 27.40,
+    "image": "assets/images/mouse.png"
+  }
+]
